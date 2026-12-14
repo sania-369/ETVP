@@ -1,4 +1,4 @@
-# Универсальный язык описания ETVP - Метод динамического вывода констант.
+# Универсальный язык описания структур "ETVP" - Метод динамического вывода констант.
 * 1 [Суть](https://github.com/sania-369/ETVP_and_Infinity/blob/main/Суть.md)
 * 2 [Ключ](https://github.com/sania-369/ETVP_and_Infinity/blob/main/Ключ.md)
 * 3 [Вывод первых](https://github.com/sania-369/Program/blob/main/Развитие/ETVP_13.3_Hyperbolic_mod_alpha-e8.py)
